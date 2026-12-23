@@ -1,2 +1,7 @@
-# hsa-triple-tax
-HSA Triple Tax — Eleanor Ridge financial tool by Shimran Alam
+# HSA Triple Tax
+
+HSA tax advantage value.
+
+Free portfolio tool from Eleanor Ridge. Education only, not financial advice.
+
+Built by Shimran Alam.
